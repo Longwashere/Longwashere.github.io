@@ -135,7 +135,7 @@ export const CareerWork: React.FC<CareerWorkProps> = ({
       </div>
 
       {/* Compact Earlier Roles & Education */}
-      <div className="mt-14 grid gap-6 border-t border-stone-200/80 pt-8 md:grid-cols-3 dark:border-stone-800/80">
+      <div className="mt-14 grid gap-6 border-t border-stone-200/80 pt-8 md:grid-cols-2 dark:border-stone-800/80">
         {earlierRoles.map((role) => (
           <div key={role.company} className="text-xs leading-relaxed">
             <div className="flex items-baseline justify-between gap-2">

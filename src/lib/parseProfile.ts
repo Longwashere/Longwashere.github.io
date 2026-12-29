@@ -505,17 +505,49 @@ const CAREER_COMPANIES: CareerCompany[] = [
     ],
     stack: ['React 19', 'Next.js', 'TypeScript', 'Hono', 'Cloudflare Workers', 'Supabase', 'Stripe'],
   },
-];
-
-const EARLIER_ROLES = [
   {
+    id: 'technicate',
     company: 'Technicate Solutions',
+    product: 'BlueDAG & Client Projects',
     role: 'Software Developer',
     location: 'Rancho Cordova, CA',
     dates: '2017 – 2018',
-    summary:
-      'Cut back-end OCR load time by 90% by simplifying the hypothesis tree; redesigned the Xamarin Android app (+40% performance); built AngularJS/React UIs and PHP/CodeIgniter/MySQL REST APIs.',
+    whatItIs:
+      'BlueDAG is an enterprise ADA accessibility compliance and field-inspection platform for municipalities and agencies, built alongside custom client web and mobile contract projects.',
+    whatIDid: [
+      'Redesigned BlueDAG’s enterprise mobile inspection app in Xamarin Android, boosting overall app performance by up to 40%.',
+      'Optimized a back-end OCR pipeline by simplifying its hypothesis tree, cutting document processing load time by 90%.',
+      'Built full-stack client web applications, RESTful document-upload APIs, and SQL databases across agile contract engagements.',
+    ],
+    logos: [
+      { src: 'images/logos/bluedag.png', alt: 'BlueDAG logo' },
+      { src: 'images/logos/technicate.png', alt: 'Technicate Solutions logo' },
+    ],
+    slides: [
+      {
+        src: 'images/bluedag-ui.jpg',
+        alt: 'BlueDAG ADA accessibility compliance software dashboard and field inspection UI',
+        caption: 'BlueDAG: enterprise compliance dashboards, GIS views & field inspection app',
+        objectPosition: 'top',
+      },
+      {
+        src: 'images/bluedag-hero.jpg',
+        alt: 'BlueDAG accessibility management platform overview (bluedag.com)',
+        caption: 'BlueDAG: accessibility compliance platform used by municipalities',
+        objectPosition: 'top',
+      },
+      {
+        src: 'images/technicate.jpg',
+        alt: 'Technicate Solutions software consulting homepage (technicate.com)',
+        caption: 'Technicate Solutions: custom web, mobile & client contract engineering',
+        objectPosition: 'top',
+      },
+    ],
+    stack: ['React', 'AngularJS', 'Xamarin Android', 'PHP / CodeIgniter', 'MySQL', 'SQL', 'WordPress'],
   },
+];
+
+const EARLIER_ROLES = [
   {
     company: 'University of California, Davis',
     role: 'Web Development Intern',

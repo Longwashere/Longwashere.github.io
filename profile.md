@@ -88,17 +88,18 @@ Seasoned Software Engineer with 9+ years building and scaling customer-facing pl
 ---
 
 ### Software Developer | Technicate Solutions
+- **Website:** https://www.technicate.com/ | **Flagship Product:** BlueDAG (https://www.bluedag.com/)
 - **Location:** Rancho Cordova, CA
 - **Dates:** Feb 2017 – Jan 2018
 - **Focus Areas:** Full-Stack Web Development, Mobile Development, OCR Optimization
 
 **Highlights:**
-- Provided web applications, mobile apps, and back-end structures for clients in an agile environment.
+- Built and maintained **BlueDAG** (https://www.bluedag.com/) along with web applications, mobile apps, and back-end systems for client contract projects in an agile environment.
 - Optimized back-end OCR process by simplifying the hypothesis tree, **decreasing processing load time by 90%**.
 - Designed and developed user interfaces using AngularJS and ReactJS.
 - Installed and managed WordPress, phpMyAdmin, and SQL databases for clients.
 - Created RESTful APIs using PHP / CodeIgniter and MySQL for document uploading.
-- Redesigned the company's enterprise mobile app using Xamarin Android, **increasing overall performance by up to 40%**.
+- Redesigned **BlueDAG's** enterprise mobile app using Xamarin Android, **increasing overall performance by up to 40%**.
 
 ---
 
