@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArrowUpRight } from 'lucide-react';
 import type { ContactInfo, SkillGroup } from '../lib/parseProfile';
 
 interface SkillsAndFooterProps {
@@ -42,22 +43,24 @@ export const SkillsAndFooter: React.FC<SkillsAndFooterProps> = ({ skills, contac
             {contact.location}
           </div>
 
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-stone-600 dark:text-stone-400">
+          <div className="flex flex-wrap items-center gap-3 text-sm">
             <a
               href={contact.linkedin}
               target="_blank"
               rel="noreferrer"
-              className="hover:text-stone-950 dark:hover:text-stone-100"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-stone-900 px-3 py-1.5 text-xs font-medium text-stone-50 transition-colors hover:bg-stone-800 dark:bg-stone-100 dark:text-stone-950 dark:hover:bg-white"
             >
-              LinkedIn
+              <span>Connect on LinkedIn</span>
+              <ArrowUpRight className="h-3.5 w-3.5 opacity-75" />
             </a>
             <a
               href={contact.github}
               target="_blank"
               rel="noreferrer"
-              className="hover:text-stone-950 dark:hover:text-stone-100"
+              className="inline-flex items-center gap-1 text-xs text-stone-600 hover:text-stone-950 dark:text-stone-400 dark:hover:text-stone-100"
             >
-              GitHub
+              <span>GitHub</span>
+              <ArrowUpRight className="h-3.5 w-3.5 text-stone-400" />
             </a>
           </div>
         </div>

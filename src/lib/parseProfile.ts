@@ -380,9 +380,9 @@ const CAREER_COMPANIES: CareerCompany[] = [
     whatItIs:
       'Flagship accounting, expense management, and tax platform used by millions of small businesses daily.',
     whatIDid: [
-      'Led the multi-year modernization of two separate QuickBooks product lines (Sales Tax and Expenses & Pay Bills), migrating legacy DojoJS platforms to modern React and TypeScript across US, CA, and UK markets.',
-      'Architected shared frontend foundations, AI-powered expense management experiences, and large-scale performance upgrades across both organizations.',
-      'Drove org-wide engineering standards by leading testing modernization across 50+ micro-frontends, mentoring 20+ engineers, and owning release stability across 20+ launches.',
+      'Led the multi-year modernization of **two separate QuickBooks product lines** (Sales Tax and Expenses & Pay Bills), migrating legacy DojoJS platforms to modern React and TypeScript across US, CA, and UK markets.',
+      'Architected shared frontend foundations, AI-powered expense management experiences, and cross-team performance migrations (**80% p99 load-time reduction, 12s to 2s**) across both organizations.',
+      'Drove org-wide engineering standards by leading Playwright testing modernization across **50+ micro-frontends**, mentoring **20+ engineers**, and owning release stability across **20+ launches**.',
     ],
     logos: [
       { src: 'images/logos/intuit.png', alt: 'Intuit logo' },
@@ -438,9 +438,9 @@ const CAREER_COMPANIES: CareerCompany[] = [
     whatItIs:
       'Global multi-brand e-commerce storefront for American Eagle and Aerie visited by millions of shoppers.',
     whatIDid: [
-      'Led teams of 3–5 UI engineers shipping the Path to Product, Category Pages, Product Pages, and Favorites across U.S. and international launches.',
-      'Delivered Buy Online, Pick Up in Store (BOPIS / Curbside) during peak COVID store closures, serving 70,000+ orders and helping protect core retail revenue.',
-      'Built post-order self-service flows (cutting call center volume by 65%) and structured SEO architecture ($1.8M forecasted impact).',
+      'Led teams of **3-5 UI engineers** shipping the Path to Product, Category Pages, Product Pages, and Favorites across U.S. and international launches.',
+      'Delivered Buy Online, Pick Up in Store (BOPIS / Curbside) during peak COVID store closures, serving **70,000+ orders** and helping protect core retail revenue.',
+      'Built post-order self-service flows (**cutting call center volume by 65%**) and structured SEO architecture (**$1.8M forecasted impact**).',
     ],
     logos: [{ src: 'images/logos/ae.png', alt: 'American Eagle Outfitters logo' }],
     slides: [
@@ -481,8 +481,8 @@ const CAREER_COMPANIES: CareerCompany[] = [
     whatItIs:
       'Hands-on product engineering for venture-backed startups alongside my own consumer and AI ventures.',
     whatIDid: [
-      'Angel-invested in and built core web applications and launch experiences for AfterHour (Founders Fund-backed) and Prune (YC-backed).',
-      'Built and scaled WallStreetDragons LLC to 100K+ followers, $30K+ MRR, and $400K+ revenue (featured in The Wall Street Journal).',
+      'Angel-invested in and built core web applications and launch experiences for **AfterHour** (Founders Fund-backed) and **Prune** (YC-backed).',
+      'Built and scaled **WallStreetDragons LLC** to **100K+ followers, $30K+ MRR, and $400K+ revenue** (featured in [*The Wall Street Journal*](https://www.wsj.com/finance/stocks/welcome-to-the-world-of-24-hour-stock-trading-5c863f0b)).',
       'Architected and shipped multiple 0-to-1 full-stack & AI products showcased below.',
     ],
     logos: [
@@ -515,8 +515,8 @@ const CAREER_COMPANIES: CareerCompany[] = [
     whatItIs:
       'BlueDAG is an enterprise ADA accessibility compliance and field-inspection platform for municipalities and agencies, built alongside custom client web and mobile contract projects.',
     whatIDid: [
-      'Redesigned BlueDAG’s enterprise mobile inspection app in Xamarin Android, boosting overall app performance by up to 40%.',
-      'Optimized a back-end OCR pipeline by simplifying its hypothesis tree, cutting document processing load time by 90%.',
+      'Redesigned **BlueDAG’s** enterprise mobile inspection app in Xamarin Android, boosting overall app performance by **up to 40%**.',
+      'Optimized a back-end OCR pipeline by simplifying its hypothesis tree, cutting document processing load time by **90%**.',
       'Built full-stack client web applications, RESTful document-upload APIs, and SQL databases across agile contract engagements.',
     ],
     logos: [

@@ -1,6 +1,7 @@
 import React from 'react';
 import type { CareerCompany, EducationItem } from '../lib/parseProfile';
 import { ImageCarousel } from './ImageCarousel';
+import { RichText } from './RichText';
 
 interface CareerWorkProps {
   companies: CareerCompany[];
@@ -65,7 +66,7 @@ export const CareerWork: React.FC<CareerWorkProps> = ({
                   )}
                 </div>
               </div>
-              <div className="flex items-center gap-2 text-xs text-stone-500 sm:text-sm dark:text-stone-400">
+              <div className="flex shrink-0 items-center gap-2 whitespace-nowrap text-xs text-stone-500 sm:text-sm dark:text-stone-400">
                 <span>{comp.role}</span>
                 <span>·</span>
                 <span className="font-mono text-xs">{comp.dates}</span>
@@ -106,7 +107,7 @@ export const CareerWork: React.FC<CareerWorkProps> = ({
                     {comp.whatIDid.map((item, i) => (
                       <li key={i} className="flex items-start gap-2.5">
                         <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-stone-400 dark:bg-stone-500" />
-                        <span>{item}</span>
+                        <RichText text={item} />
                       </li>
                     ))}
                   </ul>

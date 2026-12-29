@@ -77,22 +77,22 @@ export const Hero: React.FC<HeroProps> = ({ contact }) => {
         </div>
 
         {/* Direct Links */}
-        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm md:justify-end">
+        <div className="flex flex-wrap items-center gap-3 text-sm md:justify-end">
           <a
             href={contact.linkedin}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1 font-medium text-stone-900 underline decoration-stone-300 underline-offset-4 transition-colors hover:decoration-stone-900 dark:text-stone-100 dark:decoration-stone-700 dark:hover:decoration-stone-200"
+            className="inline-flex items-center gap-1.5 rounded-lg bg-stone-900 px-3.5 py-2 font-medium text-stone-50 shadow-xs transition-colors hover:bg-stone-800 dark:bg-stone-100 dark:text-stone-950 dark:hover:bg-white"
           >
-            <span>LinkedIn</span>
-            <ArrowUpRight className="h-3.5 w-3.5 text-stone-400" />
+            <span>Connect on LinkedIn</span>
+            <ArrowUpRight className="h-3.5 w-3.5 opacity-75" />
           </a>
 
           <a
             href={contact.github}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1 text-stone-600 underline decoration-stone-300 underline-offset-4 hover:text-stone-950 dark:text-stone-400 dark:decoration-stone-700 dark:hover:text-stone-100"
+            className="inline-flex items-center gap-1 rounded-lg border border-stone-200/90 bg-white px-3.5 py-2 text-stone-700 transition-colors hover:border-stone-300 hover:text-stone-950 dark:border-stone-800 dark:bg-stone-900/60 dark:text-stone-300 dark:hover:border-stone-700 dark:hover:text-stone-100"
           >
             <span>GitHub</span>
             <ArrowUpRight className="h-3.5 w-3.5 text-stone-400" />
