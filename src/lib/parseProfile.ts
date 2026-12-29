@@ -2,8 +2,6 @@ import rawProfileMd from '../../profile.md?raw';
 
 export interface ContactInfo {
   name: string;
-  phone: string;
-  email: string;
   linkedin: string;
   github: string;
   location: string;
@@ -534,8 +532,6 @@ export function loadProfile(): ProfileData {
   const contactKV = parseBulletKV(sections['Contact & Links'] || '');
   const contact: ContactInfo = {
     name: contactKV['Name'] || 'Long Hoang',
-    phone: contactKV['Phone'] || '',
-    email: contactKV['Email'] || '',
     linkedin: contactKV['LinkedIn'] || '',
     github: contactKV['GitHub'] || '',
     location: contactKV['Location'] || '',

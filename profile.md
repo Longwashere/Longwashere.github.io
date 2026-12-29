@@ -7,8 +7,6 @@
 ## Contact & Links
 
 - **Name:** Long Hoang
-- **Phone:** 408-726-1489
-- **Email:** Long.p.hoang1@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/longphihoang/
 - **GitHub:** https://github.com/Longwashere
 - **Website / Portfolio:** https://longwashere.github.io/

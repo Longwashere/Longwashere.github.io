@@ -12,14 +12,12 @@ interface CareerWorkProps {
     summary: string;
   }[];
   education: EducationItem[];
-  onOpenResume: () => void;
 }
 
 export const CareerWork: React.FC<CareerWorkProps> = ({
   companies,
   earlierRoles,
   education,
-  onOpenResume,
 }) => {
   return (
     <section
@@ -32,15 +30,7 @@ export const CareerWork: React.FC<CareerWorkProps> = ({
             Career Work
           </h2>
           <p className="mt-1 text-sm text-stone-500 dark:text-stone-400">
-            High-level overview of the products I built and led. Full details are in my{' '}
-            <button
-              type="button"
-              onClick={onOpenResume}
-              className="font-medium text-stone-700 underline decoration-stone-300 underline-offset-4 hover:text-stone-950 dark:text-stone-300 dark:decoration-stone-700 dark:hover:text-stone-100"
-            >
-              resume
-            </button>
-            .
+            High-level overview of the products and platforms I built and led.
           </p>
         </div>
       </div>

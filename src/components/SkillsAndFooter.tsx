@@ -1,30 +1,12 @@
-import React, { useState } from 'react';
-import { Check, Copy } from 'lucide-react';
+import React from 'react';
 import type { ContactInfo, SkillGroup } from '../lib/parseProfile';
 
 interface SkillsAndFooterProps {
   skills: SkillGroup[];
   contact: ContactInfo;
-  onOpenResume: () => void;
 }
 
-export const SkillsAndFooter: React.FC<SkillsAndFooterProps> = ({
-  skills,
-  contact,
-  onOpenResume,
-}) => {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopy = async () => {
-    try {
-      await navigator.clipboard.writeText(contact.email);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    } catch {
-      window.location.href = `mailto:${contact.email}`;
-    }
-  };
-
+export const SkillsAndFooter: React.FC<SkillsAndFooterProps> = ({ skills, contact }) => {
   return (
     <>
       <section
@@ -61,18 +43,6 @@ export const SkillsAndFooter: React.FC<SkillsAndFooterProps> = ({
           </div>
 
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-stone-600 dark:text-stone-400">
-            <button
-              type="button"
-              onClick={handleCopy}
-              className="inline-flex items-center gap-1 hover:text-stone-950 dark:hover:text-stone-100"
-            >
-              <span>{copied ? 'Copied email' : contact.email}</span>
-              {copied ? (
-                <Check className="h-3.5 w-3.5" />
-              ) : (
-                <Copy className="h-3 w-3 opacity-60" />
-              )}
-            </button>
             <a
               href={contact.linkedin}
               target="_blank"
@@ -89,13 +59,6 @@ export const SkillsAndFooter: React.FC<SkillsAndFooterProps> = ({
             >
               GitHub
             </a>
-            <button
-              type="button"
-              onClick={onOpenResume}
-              className="hover:text-stone-950 dark:hover:text-stone-100"
-            >
-              Resume
-            </button>
           </div>
         </div>
       </footer>

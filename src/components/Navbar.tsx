@@ -4,7 +4,6 @@ import { Menu, Moon, Sun, X } from 'lucide-react';
 interface NavbarProps {
   dark: boolean;
   onToggleTheme: () => void;
-  onOpenResume: () => void;
   name: string;
 }
 
@@ -14,12 +13,7 @@ const NAV_LINKS = [
   { href: '#skills', label: 'Stack' },
 ];
 
-export const Navbar: React.FC<NavbarProps> = ({
-  dark,
-  onToggleTheme,
-  onOpenResume,
-  name,
-}) => {
+export const Navbar: React.FC<NavbarProps> = ({ dark, onToggleTheme, name }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
@@ -48,24 +42,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                 {link.label}
               </a>
             ))}
-            <button
-              type="button"
-              onClick={onOpenResume}
-              className="text-sm font-medium text-stone-900 underline decoration-stone-300 underline-offset-4 transition-colors hover:decoration-stone-900 dark:text-stone-100 dark:decoration-stone-700 dark:hover:decoration-stone-200"
-            >
-              Resume
-            </button>
           </nav>
 
           <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={onOpenResume}
-              className="text-sm font-medium text-stone-800 underline decoration-stone-300 underline-offset-4 sm:hidden dark:text-stone-200 dark:decoration-stone-700"
-            >
-              Resume
-            </button>
-
             <button
               type="button"
               onClick={onToggleTheme}
