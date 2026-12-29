@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Long Hoang | Software Engineer</title>
+    <meta
+      name="description"
+      content="Long Hoang, Senior & Staff Software Engineer. 9+ years building customer-facing platforms at Intuit (QuickBooks) and American Eagle Outfitters (AE.com), plus independent AI and full-stack products."
+    />
+    <meta property="og:title" content="Long Hoang | Software Engineer" />
+    <meta
+      property="og:description"
+      content="Senior & Staff Software Engineer: Intuit (QuickBooks), American Eagle Outfitters (AE.com), RigForge, Duri, CourtRegulars, and Kettlebell Knight."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          const saved = localStorage.getItem('lh-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#fafaf9] text-stone-900 antialiased selection:bg-stone-900 selection:text-stone-50 dark:bg-[#111113] dark:text-stone-100 dark:selection:bg-stone-100 dark:selection:text-stone-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
